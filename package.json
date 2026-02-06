@@ -1,0 +1,17 @@
+{
+  "name": "expressjs-checkpoint",
+  "version": "1.0.0",
+  "description": "Express web app with time verification middleware",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^4.21.2"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
